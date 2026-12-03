@@ -1,5 +1,6 @@
 package com.example.couriermanagementsystem.repository;
 
+import com.example.couriermanagementsystem.entity.Order;
 import com.example.couriermanagementsystem.entity.User;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
@@ -7,6 +8,8 @@ import org.springframework.stereotype.Repository;
 import java.util.List;
 
 @Repository
-public interface OrdersRepository extends JpaRepository<Orders, Long> {
-    List<Orders> findByCustomer(User customer);
+public interface OrderRepository extends JpaRepository<Order, Long> {
+
+    List<Order> findByCustomer(User customer);
+
 }

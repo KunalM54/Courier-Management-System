@@ -1,0 +1,28 @@
+{
+  "pickupLocation": {
+    "addressLine": "123 Sender Street",
+    "city": "New York",
+    "state": "NY",
+    "pinCode": "10001"
+  },
+  "packages": [
+    {
+      "weight": 2.5,
+      "dropLocation": {
+        "addressLine": "456 Receiver Avenue",
+        "city": "Los Angeles",
+        "state": "CA",
+        "pinCode": "90001"
+      }
+    },
+    {
+      "weight": 1.0,
+      "dropLocation": {
+        "addressLine": "789 Recipient Lane",
+        "city": "Chicago",
+        "state": "IL",
+        "pinCode": "60601"
+      }
+    }
+  ]
+}
